@@ -66,8 +66,11 @@ You can enable **one or both** methods. If both are enabled, you choose which to
 
 1. Open **Security** settings.
 2. Under **Two-Factor Authentication**, enable the device / passkey option.
-3. When prompted, follow your browser's steps to register a **security key**, **passkey**, or **platform authenticator** (for example, fingerprint or face recognition on your computer or phone).
-4. Complete the verification to confirm the device is registered.
+3. Choose what you are registering:
+   - **Hardware security key** for a YubiKey, SoloKey, Nitrokey or similar key.
+   - **Passkey or device** for Touch ID, Face ID, Windows Hello, or a passkey saved in a password manager such as Bitwarden or 1Password. On Android, choose this option if you want your password manager to save the passkey, otherwise it will not be offered.
+4. Give it a name, enter your current password, then follow your browser's steps to register it.
+5. Complete the verification to confirm the device is registered.
 
 Passkeys and security keys do not use six-digit codes or backup codes; those apply to the authenticator app method only. You can register more than one device.
 

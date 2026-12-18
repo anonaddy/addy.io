@@ -47,13 +47,23 @@ function logMessage($message) {
 
 @servers(["local" => "127.0.0.1", "remote" => $userAndServer, "staging" => $stagingUserAndServer])
 
-@story("deploy")
+@story("deploy-old")
 startDeployment
 cloneRepository
 runComposer
 runNpm
 mergeHelpArticles
 generateAssets
+cleanOldReleases
+finishDeploy
+@endstory
+
+@story("deploy")
+startDeployment
+buildProductionLocally
+prepareRemoteRelease
+rsyncProductionBuild
+activateRemoteRelease
 cleanOldReleases
 finishDeploy
 @endstory
@@ -96,6 +106,53 @@ echo "*" > .git/info/sparse-checkout
 echo "!storage" >> .git/info/sparse-checkout
 echo "!public/build" >> .git/info/sparse-checkout
 git read-tree -mu HEAD
+@endtask
+
+@task("buildProductionLocally", ["on" => "local"])
+{{ logMessage("🏗️  Building production site locally...") }}
+set -eu
+cd {{ $localProjectDir }}
+
+php -r 'exit(PHP_VERSION_ID >= 80400 ? 0 : 1);' || {
+    echo "Local PHP 8.4 or newer is required to build this site."
+    exit 1
+}
+
+# Keep dev dependencies installed. --no-dev would remove laravel/envoy from vendor during this run.
+composer install --prefer-dist --no-scripts --no-interaction -o
+npm install --no-progress
+bash scripts/merge-help-articles.sh
+npm run prod --no-progress
+
+echo "{{ $newReleaseName }}" > build_production/release-name.txt
+@endtask
+
+@task("prepareRemoteRelease", ["on" => "remote"])
+{{ logMessage("📁  Preparing new release directory...") }}
+[ -d {{ $releasesDir }} ] || mkdir -p {{ $releasesDir }}
+mkdir {{ $newReleaseDir }}
+mkdir -p {{ $newReleaseDir }}/build_production
+@endtask
+
+@task("rsyncProductionBuild", ["on" => "local"])
+{{ logMessage("📤  Syncing production build to server...") }}
+set -eu
+cd {{ $localProjectDir }}
+
+if [ ! -d build_production ] || [ -z "$(ls -A build_production)" ]; then
+    echo "build_production is missing or empty. Aborting."
+    exit 1
+fi
+
+@foreach ($userAndServer as $server)
+rsync -avz --delete -e ssh \
+    ./build_production/ {{ trim($server) }}:{{ $newReleaseDir }}/build_production/
+@endforeach
+@endtask
+
+@task("activateRemoteRelease", ["on" => "remote"])
+{{ logMessage("🔗  Activating new release...") }}
+ln -nfs {{ $newReleaseDir }} {{ $currentDir }}
 @endtask
 
 @task("prepareReleaseToStaging", ["on" => "staging"])

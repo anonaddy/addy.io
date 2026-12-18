@@ -55,7 +55,7 @@ The extension also works in other Chromium-based browsers (e.g. Brave, Vivaldi) 
 
 <h2 id="signing-in-to-the-extension">Signing in to the extension</h2>
 
-After the extension is installed, click the addy.io icon in your toolbar. You will be asked to sign in with your addy.io **username** and **password**, the same credentials you use for [app.addy.io](https://app.addy.io). If you have [two-factor authentication](/help/security-settings/) enabled, enter your code when prompted. You can also sign in by using an [API key that you've created on you account](http://localhost:3000/help/api-settings/).
+After the extension is installed, click the addy.io icon in your toolbar. You will be asked to sign in with your addy.io **username** and **password**, the same credentials you use for [app.addy.io](https://app.addy.io). If you have [two-factor authentication](/help/security-settings/) enabled, enter your code when prompted. You can also sign in by using an [API key that you've created on you account](/help/api-settings/).
 
 If you are [self-hosting addy.io](/self-hosting) then you will need to click "Change Instance" to update the instance URL to your self-hosted one.
 

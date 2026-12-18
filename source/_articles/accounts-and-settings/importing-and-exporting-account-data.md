@@ -37,6 +37,8 @@ Exports are useful for backups before making big changes, for moving to another 
 
 If you have a [custom domain](/help/adding-a-custom-domain/) and want to add many aliases at once (e.g. a list of addresses you used elsewhere), you can import them from a file instead of creating each alias manually.
 
+If you are a member of a [Duo or Family plan](/help/duo-and-family-plans/#sharing-custom-domains), you can also import aliases for a custom domain the plan owner has shared with you. If the owner stops sharing that domain, or you leave the plan, before your import has finished, aliases at that domain are not imported.
+
 To import aliases:
 
 1. Open **Settings** and go to the **Account Data** tab.
@@ -51,4 +53,4 @@ Imported aliases behave like aliases you create in the dashboard: they forward t
 
 - **Export before big changes** - Export a backup before you bulk-delete aliases, change domains, or delete your account.
 - **Format for import** - Use the format described on the import page (e.g. CSV with headers, or one alias per line). Wrong formatting can cause imports to fail or skip rows.
-- **Custom domain required for import** - Bulk import is only for aliases at a custom domain. Standard shared-domain aliases (e.g. @anonaddy.me) are created by [generating](/help/creating-new-email-aliases/), not by bulk import.
+- **Custom domain required for import** - Bulk import is only for aliases at your own custom domain, or at one shared with you on a Duo or Family plan. Standard shared-domain aliases (e.g. @anonaddy.me) are created by [generating](/help/creating-new-email-aliases/), not by bulk import.

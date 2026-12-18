@@ -90,6 +90,7 @@ This is useful when a couple or household already owns a domain and wants everyo
 **What members get**
 
 - Create and manage their own aliases on the shared domain
+- [Import aliases](/help/importing-and-exporting-account-data/#importing-aliases-for-your-custom-domain) for the shared domain from a CSV file
 - Use their own recipients, labels and other alias settings
 
 **What stays with the owner**
