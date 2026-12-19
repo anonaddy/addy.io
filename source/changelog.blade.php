@@ -8,10 +8,17 @@ description: Product and documentation updates for addy.io.
 
 @extends('_layouts.master')
 
+@push('meta')
+    <link href="/changelog/feed.atom" type="application/atom+xml" rel="alternate" title="{{ $page->siteName }} Changelog Atom Feed">
+@endpush
+
 @section('body')
     <div class="mb-10 text-center max-w-3xl mx-auto">
         <h1 class="mb-3">Changelog</h1>
         <p class="text-grey-600 dark:text-muted text-lg mb-0">See what is new in addy.io. Updates are grouped by date and include product, documentation, and reliability improvements. They are typically published weekly.</p>
+        <p class="mt-4 mb-0">
+            @include('_components.changelog-feed-link')
+        </p>
     </div>
 
     <div class="max-w-4xl mx-auto">

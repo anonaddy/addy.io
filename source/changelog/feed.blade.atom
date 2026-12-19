@@ -1,0 +1,10 @@
+@extends('_layouts.rss')
+
+@section('feed_title', $page->siteName . ' Changelog')
+@section('feed_link', $page->baseUrl . 'changelog/')
+
+@section('entries')
+    @foreach ($changelogs as $entry)
+        @include('_components.changelog-as-rss-item')
+    @endforeach
+@endsection
