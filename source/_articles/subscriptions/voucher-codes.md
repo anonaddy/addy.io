@@ -4,13 +4,13 @@ ogtype: article
 image: https://addy.io/assets/img/help/subscriptions/voucher-codes.png
 section: content
 title: Purchasing and redeeming a voucher code
-date: 2026-05-27
+date: 2026-12-27
 description: How voucher codes work on addy.io. Purchase or redeem a voucher to upgrade or extend your subscription. Buy on the subscription page or from official resellers.
 helpCategories: [subscriptions]
 order: 3
 ---
 
-A **voucher code** on addy.io is a code you can purchase and redeem later to **upgrade** or **extend** your account’s subscription. You can buy vouchers on the addy.io [subscription page](https://app.addy.io/settings/subscription) (payment by card via Stripe) or from [official resellers](/help/voucher-codes/#official-resellers). This article explains how voucher codes work, how to purchase and redeem them, and how redemption affects your subscription. You cannot redeem a voucher if you are on a recurring card subscription; see the redemption section below.
+A **voucher code** on addy.io is a code you can purchase and redeem later to **upgrade** or **extend** your account’s subscription. You can buy vouchers on the addy.io [subscription page](https://app.addy.io/settings/subscription) (payment by card via Stripe) or from [official resellers](/help/voucher-codes/#official-resellers). This article explains how voucher codes work, how to purchase and redeem them, and how redemption affects your subscription. You cannot redeem a voucher on every plan; see [when you cannot redeem a voucher code](#when-you-cannot-redeem-a-voucher-code).
 
 <h2 id="how-do-they-work">How do they work?</h2>
 
@@ -34,7 +34,17 @@ If you already have a voucher code:
 
 1. Go to the [subscription page](https://app.addy.io/settings/subscription) and scroll to the **Voucher codes** section.
 2. Paste the code into the text input and click **Redeem voucher**.
-3. Your subscription will be upgraded or extended as described. You cannot redeem a voucher code if you are currently on a **recurring card subscription**; the option may be disabled in that case.
+3. Your subscription will be upgraded or extended as described.
+
+<h2 id="when-you-cannot-redeem-a-voucher-code">When you cannot redeem a voucher code</h2>
+
+You cannot redeem a voucher code while you have any of these:
+
+- **A card or mobile app subscription that renews automatically** - [Cancel](/help/managing-your-subscription/#cancelling) it first, then redeem the code once it has ended.
+- **A cancelled card or mobile app subscription that is still paid for** - Wait until the period you have paid for ends, then redeem the code.
+- **Pro access as a member of someone else's Duo or Family plan** - [Leave the plan](/help/duo-and-family-plans/#managing-members) first, then redeem the code.
+
+In each case the subscription page shows the reason in place of the text input.
 
 <h2 id="official-resellers">Official resellers</h2>
 

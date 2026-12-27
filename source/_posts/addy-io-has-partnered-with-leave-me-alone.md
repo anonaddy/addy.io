@@ -17,7 +17,7 @@ categories: [updates]
 
 We're excited to share that addy.io has partnered with [Leave Me Alone](https://leavemealone.com/), a privacy-first tool to unsubscribe from newsletters and manage your inbox.
 
-addy.io paid subscribers can now get 10% off a 7 day pass, 45% off the Yearly Casual Plan, or 65% off the Yearly InboxZero Hero plan.
+addy.io paid subscribers can now get 10% off a pass, or 75% off any yearly Leave Me Alone plan.
 
 How to claim your discount
 

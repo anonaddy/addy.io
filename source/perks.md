@@ -73,7 +73,7 @@ description: Where privacy is the default. Exclusive perks from privacy-first co
                 <a href="https://leavemealone.com/" class="text-2xl font-semibold text-grey-900 dark:text-white hover:text-grey-800 dark:hover:text-ink" target="_blank" rel="nofollow noopener noreferrer">Leave Me Alone</a>
             </div>
             <p class="text-sm/6 text-grey-600 dark:text-muted">A privacy-first tool to unsubscribe from newsletters and manage your inbox.</p>
-            <p class="text-sm/6 text-grey-900 dark:text-white font-semibold">addy.io paid subscribers get 10% off a 7 day pass, 45% off the Yearly Casual Plan, or 65% off the Yearly InboxZero Hero plan.</p>
+            <p class="text-sm/6 text-grey-900 dark:text-white font-semibold">addy.io paid subscribers get 10% off a pass, or 75% off any yearly Leave Me Alone plan.</p>
             <div class="mt-6">
                 <a href="https://app.addy.io/settings/perks" class="rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">Redeem Offer</a>
             </div>
