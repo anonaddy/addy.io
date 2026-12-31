@@ -2,14 +2,14 @@
 Hash: SHA256
 
 Contact: mailto:contact@help.addy.io
-Expires: 2027-01-01T00:00:00.000Z
+Expires: 2028-01-01T00:00:00.000Z
 Encryption: https://addy.io/contact-public-key.asc
 Preferred-Languages: en
 Canonical: https://addy.io/.well-known/security.txt
 -----BEGIN PGP SIGNATURE-----
 
-iIsEARYIADMWIQTmUsLbQ4WTKPNVdd6/e5PGSXUQ0AUCaVWC7BUcY29udGFjdEBo
-ZWxwLmFkZHkuaW8ACgkQv3uTxkl1ENBd5gEA6dTBP8tySesM/AGsA87mgrYrvp1A
-s7I15n3bwOVzoWcBAJuo8JBQZIE0nfeYllUxFt4sAqFbDez+8hu9bPQseSsK
-=+JwZ
+iIsEARYIADMWIQTmUsLbQ4WTKPNVdd6/e5PGSXUQ0AUCazYA5hUcY29udGFjdEBo
+ZWxwLmFkZHkuaW8ACgkQv3uTxkl1ENDQLgD/aEXVNd/mACrSlQe3NarnbT59E3WJ
+nmO9c6rXUbWwuBwBAMPuzlmWTY4egjHfaDS6MAV21nKLAEfZyH0sGqA1NygJ
+=E8Us
 -----END PGP SIGNATURE-----
