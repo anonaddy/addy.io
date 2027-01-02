@@ -148,7 +148,7 @@ Here are a few reasons I can think of:
 * Multiple domains to choose for aliases (currently anonaddy.com, anonaddy.me and other premium domains for paid plan users)
 * Ability to generate random character, random word, random noun, random male/female name aliases at shared domains
 * Ability to add additional usernames to compartmentalise aliases
-* Download and view failed deliveries
+* Preview and download failed deliveries
 * Rules for custom email flows
 * New features added regularly
 

@@ -4,7 +4,7 @@ ogtype: article
 image: https://addy.io/assets/img/help/failed-deliveries/delete-failed-delivery.png
 section: content
 title: Deleting a failed delivery
-date: 2026-05-27
+date: 2027-01-02
 description: How to delete a failed delivery from your addy.io account. Remove it from the list when you no longer need to view or resend it.
 helpCategories: [failed-deliveries]
 order: 5
@@ -20,11 +20,11 @@ When addy.io records a [failed delivery](/help/what-is-a-failed-delivery-and-why
 <h2 id="how-to-delete-a-failed-delivery">How to delete a failed delivery</h2>
 
 1. [Log in](https://app.addy.io) and go to **Failed Deliveries** in the navigation bar.
-2. Find the failed delivery you want to remove and click "Delete" as shown in the red box below.
+2. Find the failed delivery you want to remove. Open the **More actions** menu (**⋮**) at the end of its row and click **Delete**, as shown in the red box below. If no email is stored for it, there is no menu and **Delete** is shown in the row instead.
 3. Confirm by clicking **Delete failed delivery**. The failed delivery is removed from your account.
 
 <div class="flex justify-center my-8">
   <img class="shadow max-w-full h-auto" src="/assets/img/help/failed-deliveries/delete-failed-delivery.png" alt="Delete failed delivery in addy.io" title="Deleting a failed delivery">
 </div>
 
-You can delete failed deliveries one at a time. If a failed delivery has a stored email, deleting the failed-delivery entry also deletes that stored message. To reduce future failures, see [How can I prevent or reduce failed deliveries?](/help/how-can-i-prevent-or-reduce-failed-deliveries/).
+To delete several at once, tick the box at the start of each row (up to 100) and click **Delete** at the top of the list. If a failed delivery has a stored email, deleting the failed-delivery entry also deletes that stored message. To reduce future failures, see [How can I prevent or reduce failed deliveries?](/help/how-can-i-prevent-or-reduce-failed-deliveries/).

@@ -4,13 +4,13 @@ ogtype: article
 image: https://addy.io/assets/img/help/accounts-and-settings/security-settings-page.png
 section: content
 title: Security Settings
-date: 2026-05-19
+date: 2027-01-01
 description: How to manage addy.io security settings - change your password, log out of other sessions, enable two-factor authentication (2FA) with an authenticator app or passkey, and generate backup codes to keep your account secure.
 helpCategories: [accounts-and-settings]
 order: 3
 ---
 
-Security settings help you protect your addy.io account: you can change your password, sign out of other devices or browsers, turn on two-factor authentication (2FA) with an authenticator app or a device/passkey, and generate backup codes in case you lose access to your authenticator app. This article walks you through each option. You can find them under **Settings** in the navigation bar, then the  **Security** tab.
+Security settings help you protect your addy.io account: you can change your password, sign out of other devices or browsers, turn on two-factor authentication (2FA) with an authenticator app or a device/passkey, and generate backup codes in case you lose access to your authenticator app, security key or passkey. This article walks you through each option. You can find them under **Settings** in the navigation bar, then the  **Security** tab.
 
 <h2 id="where-to-find-security-settings">Where to find Security Settings</h2>
 
@@ -72,7 +72,7 @@ You can enable **one or both** methods. If both are enabled, you choose which to
 4. Give it a name, enter your current password, then follow your browser's steps to register it.
 5. Complete the verification to confirm the device is registered.
 
-Passkeys and security keys do not use six-digit codes or backup codes; those apply to the authenticator app method only. You can register more than one device.
+Passkeys and security keys do not use six-digit codes. If this is your first 2FA method, you will be shown a **backup code** to save and confirm before the key can be used. You can use that code to log in if you lose the key. You can register more than one device.
 
 <h3 id="using-both-methods">Using both methods</h3>
 
@@ -84,7 +84,9 @@ With both methods enabled, after you enter your password you will be asked to ch
 
 <h2 id="generating-a-new-backup-code">Generating a new backup code</h2>
 
-Backup codes are one-time codes you can use to log in when you do not have your authenticator app (for example, if you lost your phone). You should store them somewhere safe and private (e.g. a password manager or secure note).
+Backup codes are one-time codes you can use to log in when you do not have your authenticator app, security key or passkey (for example, if you lost your phone). You should store them somewhere safe and private (e.g. a password manager or secure note).
+
+To log in with one, enter your username and password, then click **Use backup code** on the page that asks for your second factor. This turns off 2FA on your account and removes any security keys and passkeys, so set up 2FA again once you are logged in.
 
 To generate new backup codes:
 
@@ -94,4 +96,4 @@ To generate new backup codes:
 4. Click to **Generate** or **Regenerate** backup codes. **Important:** Generating new codes may invalidate any previous backup codes, so only do this if you need fresh codes or have lost the old ones.
 5. Copy or download the code and store it securely.
 
-If you have the authenticator app enabled and lose both your app and your backup codes, [contact support](/contact/) to request account recovery. For general login issues, see [What to do if you have forgotten your username or password](/help/what-to-do-if-you-have-forgotten-your-username-or-password/).
+If you lose both your 2FA device and your backup codes, [contact support](/contact/) to request account recovery. For general login issues, see [What to do if you have forgotten your username or password](/help/what-to-do-if-you-have-forgotten-your-username-or-password/).

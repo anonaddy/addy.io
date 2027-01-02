@@ -95,7 +95,7 @@ These messages are accepted by addy.io but classified as spam by filtering and p
 What to do:
 
 - Review the failed delivery details to identify the filtering reason (for example a listed sending IP).
-- [View or download](/help/downloading-and-viewing-a-failed-delivery/) the stored message if you need the content (for example a purchase receipt or verification code). Treat downloaded quarantined mail carefully - it may still contain malicious links or attachments.
+- [Preview](/help/downloading-and-viewing-a-failed-delivery/#preview-a-failed-delivery) the stored message if you need the content (for example a purchase receipt or verification code), or download it if you need an attachment. Treat downloaded quarantined mail carefully - it may still contain malicious links or attachments.
 - For legitimate senders, ask them (or their mail provider) to fix the listed IP, improve reputation, and verify SPF, DKIM, DMARC, PTR, and HELO/EHLO setup.
 - Do not contact support asking to "mark as safe" or force-forward quarantined mail. See [Why can't quarantined emails be released or marked as safe?](#why-cant-quarantined-emails-be-released-or-marked-as-safe) below.
 - Do not whitelist obviously abusive senders. If needed, report abuse using [Report abuse](/help/report-abuse/).
@@ -113,11 +113,11 @@ addy.io is an email forwarding service, but it also operates mail servers that s
 
 What you can do instead:
 
-- [Download or view](/help/downloading-and-viewing-a-failed-delivery/) the quarantined message from **Failed Deliveries** when storage is enabled, so you can still read important content without addy.io forwarding it.
+- [Preview or download](/help/downloading-and-viewing-a-failed-delivery/) the quarantined message from **Failed Deliveries** when storage is enabled, so you can still read important content without addy.io forwarding it.
 - Contact the sender or their provider so they can delist / repair their mail setup. Once their IP or domain is no longer listed and reputation improves, future messages are more likely to forward normally.
 
 <div class="flex justify-center my-8">
   <img class="shadow max-w-full h-auto" src="/assets/img/help/failed-deliveries/failed-deliveries.png" alt="Failed deliveries list in addy.io" title="Failed deliveries">
 </div>
 
-addy.io stores failed deliveries so you can inspect the error and the message. You can [download and view](/help/downloading-and-viewing-a-failed-delivery/) them, [resend](/help/resending-a-failed-delivery/) after fixing the issue (outbound bounces only), or [delete](/help/deleting-a-failed-delivery/) them from the list. To reduce future failures, see [How can I prevent or reduce failed deliveries?](/help/how-can-i-prevent-or-reduce-failed-deliveries/).
+addy.io stores failed deliveries so you can inspect the error and the message. You can [preview and download](/help/downloading-and-viewing-a-failed-delivery/) them, [resend](/help/resending-a-failed-delivery/) after fixing the issue (outbound bounces only), or [delete](/help/deleting-a-failed-delivery/) them from the list. To reduce future failures, see [How can I prevent or reduce failed deliveries?](/help/how-can-i-prevent-or-reduce-failed-deliveries/).

@@ -69,7 +69,7 @@ If you use Yahoo or AOL, avoid marking forwarded emails as spam to get rid of th
 - **Reduce sudden bursts** - If you forward very high volumes to one inbox, spreading traffic or using another verified recipient can help.
 - **Adjust forwarding settings** - Steps that can help your email provider accept forwards more reliably (banner, From format, encryption) are in [How can I prevent or reduce failed deliveries?](/help/how-can-i-prevent-or-reduce-failed-deliveries/) and the [FAQ](/faq/#im-not-receiving-any-emails-whats-wrong).
 
-If mail **never** arrives and you see a **failed delivery** in the dashboard, use [Downloading and viewing a failed delivery](/help/downloading-and-viewing-a-failed-delivery/) to read the exact error from your email provider.
+If mail **never** arrives and you see a **failed delivery** in the dashboard, use [Previewing and downloading a failed delivery](/help/downloading-and-viewing-a-failed-delivery/) to read the exact error from your email provider.
 
 <h2 id="when-to-contact-support">When to contact support</h2>
 
